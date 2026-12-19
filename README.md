@@ -3,8 +3,8 @@
 <p align="center">
   <img src="./diro-uchure-banner.png"
        alt="Diro Uchure Banner"
-       width="800"
-       height="200">
+       width="100"
+       height="100">
 </p>
 
 
