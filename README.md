@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Diro Uchure
 
-<!--
-**Dirouchure/Dirouchure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Software Engineering Student | Full-Stack Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Software Engineering Student
+- 💻 Interested in Web Development
+- 🌱 Learning Full-Stack Development
+- 🎯 Building creative and useful projects
+
+## 🛠️ My Technologies
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- Git & GitHub
+
+## 📂 My Projects
+I enjoy creating websites and learning new technologies through practical projects.
+
+## 📊 My GitHub Journey
+Thanks for visiting my profile!
+
+**Let's build something amazing together!** 🚀
