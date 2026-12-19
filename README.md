@@ -1,3 +1,11 @@
+
+<p align="center">
+  <img src="banner.png" alt="Diro Uchure Banner" width="100%">
+</p>
+
+
+
+
 ## 👨‍💻 About Me
 
 I'm Diro Uchure, a Software Engineering student
