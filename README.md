@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./diro-uchure-banner.png"
+  <img src="./diro-uchure-banner.png.png"
        alt="Diro Uchure Banner"
        width="800">
 </p>
