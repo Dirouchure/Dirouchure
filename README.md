@@ -23,8 +23,8 @@ passionate about technology and web development.
 - ## 🤝 Connect With Me
 
 - GitHub: https://github.com/Dirouchure
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/diro-uchure-91a03b372/
+- Email: dirouchure@gmail.com
 - ## 🛠️ Languages and Technologies
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
