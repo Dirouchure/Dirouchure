@@ -1,6 +1,8 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dirouchure/Dirouchure/main/diro-uchure-banner.png" width="800" alt="Diro Uchure Banner">
+  <img src="./diro-uchure-banner.png"
+       alt="Diro Uchure Banner"
+       width="800">
 </p>
 
 <h1 align="center">Hi, I'm Diro Uchure 👋</h1>
